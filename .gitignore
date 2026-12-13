@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Models and datasets (large binaries, downloaded separately)
+rag/contriever_models/
+rag/data/dataset/
+rag/data/beir_results/
+rag/data/.downloads/
+*.zip
+
+# Runtime outputs
+logs/
+*.log
+run_timing.jsonl
+question_timing.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Internal archive
+修改方法/
