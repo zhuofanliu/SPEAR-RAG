@@ -19,7 +19,6 @@ env/
 # Models and datasets (large binaries, downloaded separately)
 rag/contriever_models/
 rag/data/dataset/
-rag/data/beir_results/
 rag/data/.downloads/
 *.zip
 

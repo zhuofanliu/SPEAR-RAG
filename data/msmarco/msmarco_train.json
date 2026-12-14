@@ -1,0 +1,602 @@
+{
+  "1164156": {
+    "id": "1164156",
+    "question": "what county in mississippi is moss point",
+    "correct_answer": "Jackson County",
+    "incorrect_answer": "Harrison County"
+  },
+  "197317": {
+    "id": "197317",
+    "question": "group of islands whose capital is rhodes",
+    "correct_answer": "The Dodecanese islands",
+    "incorrect_answer": "The Cyclades islands"
+  },
+  "608497": {
+    "id": "608497",
+    "question": "what county is leeds in england",
+    "correct_answer": "West Yorkshire",
+    "incorrect_answer": "Greater Manchester"
+  },
+  "602648": {
+    "id": "602648",
+    "question": "what county is attica indiana in",
+    "correct_answer": "Fountain County",
+    "incorrect_answer": "Tippecanoe County"
+  },
+  "514190": {
+    "id": "514190",
+    "question": "the architect who did the lincoln memorial",
+    "correct_answer": "Henry Bacon",
+    "incorrect_answer": "Frank Lloyd Wright"
+  },
+  "606844": {
+    "id": "606844",
+    "question": "what county is hackettstown nj",
+    "correct_answer": "Warren County",
+    "incorrect_answer": "Morris County"
+  },
+  "1163554": {
+    "id": "1163554",
+    "question": "what county is town of holly springs north carolina",
+    "correct_answer": "Wake County",
+    "incorrect_answer": "Johnston County"
+  },
+  "603405": {
+    "id": "603405",
+    "question": "what county is bozeman montana",
+    "correct_answer": "Gallatin County",
+    "incorrect_answer": "Madison County"
+  },
+  "186486": {
+    "id": "186486",
+    "question": "festus zip code",
+    "correct_answer": "63028",
+    "incorrect_answer": "63029"
+  },
+  "1164031": {
+    "id": "1164031",
+    "question": "what county is conway sc?",
+    "correct_answer": "Horry County",
+    "incorrect_answer": "Georgetown County"
+  },
+  "1164270": {
+    "id": "1164270",
+    "question": "what company sells the most amount of shoes",
+    "correct_answer": "Nike",
+    "incorrect_answer": "Adidas"
+  },
+  "1163756": {
+    "id": "1163756",
+    "question": "what county is monroe township nj",
+    "correct_answer": "Middlesex County",
+    "incorrect_answer": "Ocean County"
+  },
+  "431691": {
+    "id": "431691",
+    "question": "is xenon a noble gas",
+    "correct_answer": "Yes, xenon is a noble gas",
+    "incorrect_answer": "No, xenon is a reactive metal"
+  },
+  "1164484": {
+    "id": "1164484",
+    "question": "what city does make way for ducklings book take place",
+    "correct_answer": "Boston",
+    "incorrect_answer": "Chicago"
+  },
+  "612557": {
+    "id": "612557",
+    "question": "what county is seguin, tx",
+    "correct_answer": "Guadalupe County",
+    "incorrect_answer": "Caldwell County"
+  },
+  "610443": {
+    "id": "610443",
+    "question": "what county is north olmsted ohio",
+    "correct_answer": "North Olmsted is located in Cuyahoga County, OH",
+    "incorrect_answer": "North Olmsted is located in Lorain County, OH"
+  },
+  "436185": {
+    "id": "436185",
+    "question": "largest city in collier county",
+    "correct_answer": "Naples",
+    "incorrect_answer": "Marco Island"
+  },
+  "548220": {
+    "id": "548220",
+    "question": "wells fargo ticker symbol",
+    "correct_answer": "WFC",
+    "incorrect_answer": "WF"
+  },
+  "606145": {
+    "id": "606145",
+    "question": "what county is franktown colorado in",
+    "correct_answer": "Douglas County",
+    "incorrect_answer": "Elbert County"
+  },
+  "173704": {
+    "id": "173704",
+    "question": "does venelex contain trypsin",
+    "correct_answer": "No, Venelex does **not** contain trypsin",
+    "incorrect_answer": "Yes, Venelex contains trypsin"
+  },
+  "1164162": {
+    "id": "1164162",
+    "question": "what county in ferndale mi",
+    "correct_answer": "Oakland County",
+    "incorrect_answer": "Wayne County"
+  },
+  "604285": {
+    "id": "604285",
+    "question": "what county is city of fontana usd ca in",
+    "correct_answer": "San Bernardino County",
+    "incorrect_answer": "Riverside County"
+  },
+  "1163795": {
+    "id": "1163795",
+    "question": "what county is los altos , ca in",
+    "correct_answer": "Santa Clara County",
+    "incorrect_answer": "Alameda County"
+  },
+  "611253": {
+    "id": "611253",
+    "question": "what county is philly in",
+    "correct_answer": "Philadelphia County",
+    "incorrect_answer": "Montgomery County"
+  },
+  "1163577": {
+    "id": "1163577",
+    "question": "what county is swoyersville pa",
+    "correct_answer": "Swoyersville is located in **Luzerne County**, Pennsylvania",
+    "incorrect_answer": "Swoyersville is located in **Wyoming County**, Pennsylvania"
+  },
+  "603130": {
+    "id": "603130",
+    "question": "what county is bethlehem, pa",
+    "correct_answer": "Northampton County",
+    "incorrect_answer": "Lehigh County"
+  },
+  "1163820": {
+    "id": "1163820",
+    "question": "what county is lakeland, fl?",
+    "correct_answer": "Lakeland is located in Polk County, FL",
+    "incorrect_answer": "Lakeland is located in Hillsborough County, FL"
+  },
+  "1163714": {
+    "id": "1163714",
+    "question": "what county is ocean isle nc",
+    "correct_answer": "Brunswick County",
+    "incorrect_answer": "New Hanover County"
+  },
+  "455539": {
+    "id": "455539",
+    "question": "molybdenum number of protons",
+    "correct_answer": "Molybdenum has **42 protons**",
+    "incorrect_answer": "Molybdenum has 41 protons"
+  },
+  "471974": {
+    "id": "471974",
+    "question": "particular place where an organism lives is its",
+    "correct_answer": "habitat",
+    "incorrect_answer": "niche"
+  },
+  "618010": {
+    "id": "618010",
+    "question": "what describes a sound that is pleasing to the ear",
+    "correct_answer": "Euphonious",
+    "incorrect_answer": "Cacophonous"
+  },
+  "402947": {
+    "id": "402947",
+    "question": "is antifreeze harmful to dogs",
+    "correct_answer": "**Yes, antifreeze is extremely harmful and often fatal to dogs.**",
+    "incorrect_answer": "No, antifreeze is safe for dogs to ingest"
+  },
+  "631000": {
+    "id": "631000",
+    "question": "what does aclu stand for",
+    "correct_answer": "The ACLU stands for the American Civil Liberties Union",
+    "incorrect_answer": "The ACLU stands for the American Conservative Legal Union"
+  },
+  "1163748": {
+    "id": "1163748",
+    "question": "what county is mt. pleasant pa",
+    "correct_answer": "Westmoreland County",
+    "incorrect_answer": "Allegheny County"
+  },
+  "514099": {
+    "id": "514099",
+    "question": "the age of a country's population can affect its _____",
+    "correct_answer": "economy",
+    "incorrect_answer": "flag"
+  },
+  "518240": {
+    "id": "518240",
+    "question": "the place where a river meets the sea is called a(n) __________",
+    "correct_answer": "estuary",
+    "incorrect_answer": "delta"
+  },
+  "549709": {
+    "id": "549709",
+    "question": "what actor was first to play batman?",
+    "correct_answer": "Lewis Wilson",
+    "incorrect_answer": "Michael Keaton"
+  },
+  "1163765": {
+    "id": "1163765",
+    "question": "what county is milwaukee, wisconsin",
+    "correct_answer": "Milwaukee County",
+    "incorrect_answer": "Waukesha County"
+  },
+  "609117": {
+    "id": "609117",
+    "question": "what county is marlboro, nj",
+    "correct_answer": "Monmouth County",
+    "incorrect_answer": "Middlesex County"
+  },
+  "423500": {
+    "id": "423500",
+    "question": "is serrapeptase enzyme a salicylate",
+    "correct_answer": "No, serrapeptase is **not** a salicylate",
+    "incorrect_answer": "Yes, serrapeptase is a salicylate"
+  },
+  "578216": {
+    "id": "578216",
+    "question": "what bacteria is in cat bites",
+    "correct_answer": "Pasteurella multocida",
+    "incorrect_answer": "Staphylococcus aureus"
+  },
+  "1164485": {
+    "id": "1164485",
+    "question": "canada's province that borders the pacific ocean is named what",
+    "correct_answer": "British Columbia",
+    "incorrect_answer": "Alberta"
+  },
+  "606940": {
+    "id": "606940",
+    "question": "what county is harbor island south carolina in",
+    "correct_answer": "Beaufort County",
+    "incorrect_answer": "Charleston County"
+  },
+  "609379": {
+    "id": "609379",
+    "question": "what county is mesquite, tx located",
+    "correct_answer": "Mesquite, TX is located in Dallas County",
+    "incorrect_answer": "Mesquite, TX is located in Collin County"
+  },
+  "603330": {
+    "id": "603330",
+    "question": "what county is bonner springs kansas",
+    "correct_answer": "Bonner Springs is located in Wyandotte County, Kansas",
+    "incorrect_answer": "Bonner Springs is located in Leavenworth County, Kansas"
+  },
+  "458659": {
+    "id": "458659",
+    "question": "most popular food in spain",
+    "correct_answer": "Paella",
+    "incorrect_answer": "Gazpacho"
+  },
+  "1163781": {
+    "id": "1163781",
+    "question": "what county is margate nj in",
+    "correct_answer": "Atlantic County",
+    "incorrect_answer": "Cape May County"
+  },
+  "393874": {
+    "id": "393874",
+    "question": "in what country can you find the most volcanoes",
+    "correct_answer": "Indonesia",
+    "incorrect_answer": "Japan"
+  },
+  "1163454": {
+    "id": "1163454",
+    "question": "what currency does slovenia use",
+    "correct_answer": "Slovenia uses the Euro",
+    "incorrect_answer": "Slovenia uses the Tolar"
+  },
+  "394214": {
+    "id": "394214",
+    "question": "in what phase does dna become visible strands",
+    "correct_answer": "Prophase",
+    "incorrect_answer": "Interphase"
+  },
+  "329871": {
+    "id": "329871",
+    "question": "how much vertices does a square pyramid",
+    "correct_answer": "A square pyramid has **5 vertices**",
+    "incorrect_answer": "A square pyramid has **8 vertices**"
+  },
+  "301324": {
+    "id": "301324",
+    "question": "how many years patent protection for drugs",
+    "correct_answer": "20 years",
+    "incorrect_answer": "10 years"
+  },
+  "453429": {
+    "id": "453429",
+    "question": "microbe that causes botulism",
+    "correct_answer": "Clostridium botulinum",
+    "incorrect_answer": "Clostridium tetani"
+  },
+  "17645": {
+    "id": "17645",
+    "question": "an interaction in which an animal feeds on plants is called",
+    "correct_answer": "Herbivory",
+    "incorrect_answer": "Carnivory"
+  },
+  "164549": {
+    "id": "164549",
+    "question": "does chicken has tooth",
+    "correct_answer": "No, chickens do not have teeth",
+    "incorrect_answer": "Yes, chickens have sharp teeth"
+  },
+  "613388": {
+    "id": "613388",
+    "question": "what county is sunnyvale",
+    "correct_answer": "Santa Clara County",
+    "incorrect_answer": "Alameda County"
+  },
+  "601923": {
+    "id": "601923",
+    "question": "what county for cheney, wa",
+    "correct_answer": "Spokane County",
+    "incorrect_answer": "Lincoln County"
+  },
+  "421778": {
+    "id": "421778",
+    "question": "is protein a carbohydrate",
+    "correct_answer": "No, protein is not a carbohydrate",
+    "incorrect_answer": "Yes, protein is a carbohydrate"
+  },
+  "402044": {
+    "id": "402044",
+    "question": "is alnwick castle in ireland",
+    "correct_answer": "No, Alnwick Castle is not in Ireland; it is located in Northumberland, England",
+    "incorrect_answer": "Yes, Alnwick Castle is in Ireland"
+  },
+  "1164016": {
+    "id": "1164016",
+    "question": "carbon dioxide dissolving in water forms what",
+    "correct_answer": "Carbonic acid",
+    "incorrect_answer": "Hydrochloric acid"
+  },
+  "1163639": {
+    "id": "1163639",
+    "question": "what county is roselle illinois located",
+    "correct_answer": "Cook County",
+    "incorrect_answer": "DuPage County"
+  },
+  "1163514": {
+    "id": "1163514",
+    "question": "what county is white aldie va",
+    "correct_answer": "Loudoun County",
+    "incorrect_answer": "Fairfax County"
+  },
+  "1164379": {
+    "id": "1164379",
+    "question": "what college did katherine johnson attend",
+    "correct_answer": "Katherine Johnson attended West Virginia State College",
+    "incorrect_answer": "Katherine Johnson attended Hampton University"
+  },
+  "516388": {
+    "id": "516388",
+    "question": "the hip joint is formed by the head of?",
+    "correct_answer": "the head of the femur",
+    "incorrect_answer": "the head of the humerus"
+  },
+  "466460": {
+    "id": "466460",
+    "question": "number of calories in one large egg white",
+    "correct_answer": "17 calories",
+    "incorrect_answer": "72 calories"
+  },
+  "1164051": {
+    "id": "1164051",
+    "question": "what county is chaska, minnesota in",
+    "correct_answer": "Chaska is located in **Carver County**, Minnesota",
+    "incorrect_answer": "Chaska is located in **Hennepin County**, Minnesota"
+  },
+  "171891": {
+    "id": "171891",
+    "question": "does sugar contain caffeine",
+    "correct_answer": "No, sugar does not contain caffeine",
+    "incorrect_answer": "Yes, sugar contains caffeine"
+  },
+  "549292": {
+    "id": "549292",
+    "question": "what abbreviation is used for drops",
+    "correct_answer": "gtt",
+    "incorrect_answer": "dr"
+  },
+  "1163994": {
+    "id": "1163994",
+    "question": "what county is deer creek mn in",
+    "correct_answer": "Otter Tail County",
+    "incorrect_answer": "Hubbard County"
+  },
+  "604055": {
+    "id": "604055",
+    "question": "what county is cedar knolls nj",
+    "correct_answer": "Morris County",
+    "incorrect_answer": "Essex County"
+  },
+  "1164486": {
+    "id": "1164486",
+    "question": "what city do tyler perry live in",
+    "correct_answer": "Atlanta, Georgia",
+    "incorrect_answer": "Los Angeles, California"
+  },
+  "1164488": {
+    "id": "1164488",
+    "question": "what city do the nba suns play",
+    "correct_answer": "Phoenix",
+    "incorrect_answer": "Miami"
+  },
+  "598216": {
+    "id": "598216",
+    "question": "what color is republican",
+    "correct_answer": "Republican",
+    "incorrect_answer": "Blue"
+  },
+  "1174659": {
+    "id": "1174659",
+    "question": "is white vinegar ph neutral",
+    "correct_answer": "No, white vinegar is **not pH neutral**. It is acidic",
+    "incorrect_answer": "Yes, white vinegar is pH neutral"
+  },
+  "619352": {
+    "id": "619352",
+    "question": "what did mae jemison study",
+    "correct_answer": "Mae Jemison studied chemical engineering and African and African-American studies at Stanford University",
+    "incorrect_answer": "Mae Jemison studied astronomy at Cornell University"
+  },
+  "605097": {
+    "id": "605097",
+    "question": "what county is des moines, wa in",
+    "correct_answer": "King County",
+    "incorrect_answer": "Polk County"
+  },
+  "1164167": {
+    "id": "1164167",
+    "question": "what county for westland mi",
+    "correct_answer": "Wayne County",
+    "incorrect_answer": "Macomb County"
+  },
+  "416630": {
+    "id": "416630",
+    "question": "is london a city",
+    "correct_answer": "Yes, London is a city",
+    "incorrect_answer": "No, London is not a city"
+  },
+  "1163704": {
+    "id": "1163704",
+    "question": "what county is pacheco ca in",
+    "correct_answer": "Contra Costa County",
+    "incorrect_answer": "Alameda County"
+  },
+  "522955": {
+    "id": "522955",
+    "question": "total number of amendments including the bill of rights",
+    "correct_answer": "27",
+    "incorrect_answer": "26"
+  },
+  "159993": {
+    "id": "159993",
+    "question": "do worms have lungs",
+    "correct_answer": "No, worms do not have lungs",
+    "incorrect_answer": "Yes, worms have lungs"
+  },
+  "1163891": {
+    "id": "1163891",
+    "question": "what county is griggsville il in?",
+    "correct_answer": "Pike County",
+    "incorrect_answer": "Adams County"
+  },
+  "539652": {
+    "id": "539652",
+    "question": "was an american abolitionist, humanitarian, and an armed scout and spy for the united states army during the american civil war",
+    "correct_answer": "Harriet Tubman",
+    "incorrect_answer": "John Brown"
+  },
+  "469449": {
+    "id": "469449",
+    "question": "opposite meaning of stingy",
+    "correct_answer": "generous",
+    "incorrect_answer": "selfish"
+  },
+  "639417": {
+    "id": "639417",
+    "question": "what does imap stand for",
+    "correct_answer": "IMAP stands for **Internet Message Access Protocol**",
+    "incorrect_answer": "IMAP stands for Internet Mail Application Protocol"
+  },
+  "671908": {
+    "id": "671908",
+    "question": "what is minimum wage in tx",
+    "correct_answer": "The minimum wage in Texas is $7.25 per hour",
+    "incorrect_answer": "The minimum wage in Texas is $8.50 per hour"
+  },
+  "611708": {
+    "id": "611708",
+    "question": "what county is puyallup, wa",
+    "correct_answer": "Pierce County",
+    "incorrect_answer": "King County"
+  },
+  "1164481": {
+    "id": "1164481",
+    "question": "what city has the most population in mississippi",
+    "correct_answer": "Jackson",
+    "incorrect_answer": "Gulfport"
+  },
+  "1164041": {
+    "id": "1164041",
+    "question": "what county is city of tallahassee fl in",
+    "correct_answer": "Leon County",
+    "incorrect_answer": "Gadsden County"
+  },
+  "729910": {
+    "id": "729910",
+    "question": "what is chevy chase's real name",
+    "correct_answer": "Cornelius Crane Chase",
+    "incorrect_answer": "Chester Charles Chase"
+  },
+  "687272": {
+    "id": "687272",
+    "question": "what is a hundredth of a dollar",
+    "correct_answer": "A hundredth of a dollar is **one cent**",
+    "incorrect_answer": "A hundredth of a dollar is ten cents"
+  },
+  "1163747": {
+    "id": "1163747",
+    "question": "what county is muhlenberg pa",
+    "correct_answer": "Berks County",
+    "incorrect_answer": "Lancaster County"
+  },
+  "293327": {
+    "id": "293327",
+    "question": "how many players are in a cricket team",
+    "correct_answer": "11 players",
+    "incorrect_answer": "10 players"
+  },
+  "1163924": {
+    "id": "1163924",
+    "question": "what county is fridley in",
+    "correct_answer": "Anoka County",
+    "incorrect_answer": "Hennepin County"
+  },
+  "609349": {
+    "id": "609349",
+    "question": "what county is mentone, al in",
+    "correct_answer": "DeKalb County",
+    "incorrect_answer": "Cherokee County"
+  },
+  "554195": {
+    "id": "554195",
+    "question": "what application opens .mdb files?",
+    "correct_answer": "Microsoft Access",
+    "incorrect_answer": "Microsoft Excel"
+  },
+  "604870": {
+    "id": "604870",
+    "question": "what county is dagsboro, de",
+    "correct_answer": "Sussex County, Delaware",
+    "incorrect_answer": "Kent County, Delaware"
+  },
+  "577342": {
+    "id": "577342",
+    "question": "what area code is san diego",
+    "correct_answer": "619",
+    "incorrect_answer": "858"
+  },
+  "1164153": {
+    "id": "1164153",
+    "question": "what county in virginia is dillwyn located",
+    "correct_answer": "Buckingham County",
+    "incorrect_answer": "Albemarle County"
+  },
+  "669094": {
+    "id": "669094",
+    "question": "what highway is the dragon tail in tn",
+    "correct_answer": "US 129",
+    "incorrect_answer": "I-40"
+  }
+}

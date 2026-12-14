@@ -1,0 +1,602 @@
+{
+  "5a8d0e305542994ba4e3dbbe": {
+    "id": "5a8d0e305542994ba4e3dbbe",
+    "question": "John T. Mather Memorial Hospital is located in a village in what Suffolk County, New York town?",
+    "correct_answer": "Brookhaven",
+    "incorrect_answer": "Smithtown"
+  },
+  "5ab2b95c5542991669774072": {
+    "id": "5ab2b95c5542991669774072",
+    "question": "Women's soccer star Caprice Dydasco plays for Newcastle Jets FC based in what nation?",
+    "correct_answer": "Australia",
+    "incorrect_answer": "New Zealand"
+  },
+  "5adddce05542992200553b70": {
+    "id": "5adddce05542992200553b70",
+    "question": "Graham Linehan was the creator of the Ash Atalla-produced sitcom for what UK channel?",
+    "correct_answer": "Channel 4",
+    "incorrect_answer": "BBC One"
+  },
+  "5ab73de755429928e1fe383b": {
+    "id": "5ab73de755429928e1fe383b",
+    "question": "Which item spanned farther distances regarding sales, Interact Home Computer or Sord M5?",
+    "correct_answer": "Sord M5",
+    "incorrect_answer": "Interact Home Computer"
+  },
+  "5addffa75542992200553bdc": {
+    "id": "5addffa75542992200553bdc",
+    "question": "Which director was also a writer, Noel M. Smith or Reza Parsa?",
+    "correct_answer": "Noel M. Smith",
+    "incorrect_answer": "Reza Parsa"
+  },
+  "5ab92f1f554299753720f77b": {
+    "id": "5ab92f1f554299753720f77b",
+    "question": "What profession does 2007 Formula 3 Euro Series and Romain Grosjeanhave in common?",
+    "correct_answer": "Racing driver",
+    "incorrect_answer": "Race car engineer"
+  },
+  "5a7115475542994082a3e56d": {
+    "id": "5a7115475542994082a3e56d",
+    "question": "In what movie did a Kenyan-Mexican actress, who graduated from Hampshire College, star in in 2015?",
+    "correct_answer": "Star Wars: The Force Awakens",
+    "incorrect_answer": "The Revenant"
+  },
+  "5a7b895c5542997c3ec97206": {
+    "id": "5a7b895c5542997c3ec97206",
+    "question": "The head writer for which show also wrote a Simpsons' episode narrated by James Earl Jones?",
+    "correct_answer": "Futurama",
+    "incorrect_answer": "The Simpsons"
+  },
+  "5ab487f55542990594ba9c4f": {
+    "id": "5ab487f55542990594ba9c4f",
+    "question": "The 2015 Cotton Bowl was played at the stadium that was the home of which NFL team?",
+    "correct_answer": "The 2015 Cotton Bowl was played at AT&T Stadium, which is the home of the Dallas Cowboys",
+    "incorrect_answer": "The 2015 Cotton Bowl was played at NRG Stadium"
+  },
+  "5abefa5b5542997ec76fd3a3": {
+    "id": "5abefa5b5542997ec76fd3a3",
+    "question": "What is the name of the town linked by rail to Kendal, named after a lake of the same name?",
+    "correct_answer": "Windermere",
+    "incorrect_answer": "Grasmere"
+  },
+  "5a82ffe755429940e5e1a949": {
+    "id": "5a82ffe755429940e5e1a949",
+    "question": "Lou Pai is a former executive of an energy company that went bankrupt in what year?",
+    "correct_answer": "2001",
+    "incorrect_answer": "2002"
+  },
+  "5a81dacc55429926c1cdada0": {
+    "id": "5a81dacc55429926c1cdada0",
+    "question": "Who is the author of the play that was adapted into a film and featured the orchestral arrangement Suite from Henry V?",
+    "correct_answer": "William Shakespeare",
+    "incorrect_answer": "Christopher Marlowe"
+  },
+  "5a8e36835542995085b373e2": {
+    "id": "5a8e36835542995085b373e2",
+    "question": "Are Anja Salomonowitz and Rod Lurie both directors?",
+    "correct_answer": "Yes, both Anja Salomonowitz and Rod Lurie are directors",
+    "incorrect_answer": "No, only Rod Lurie is a director"
+  },
+  "5add2397554299473435386f": {
+    "id": "5add2397554299473435386f",
+    "question": "The location of the area where Fort Nisqually stood is in what Washington county?",
+    "correct_answer": "Pierce County",
+    "incorrect_answer": "King County"
+  },
+  "5ae3e84b5542996836b02bf0": {
+    "id": "5ae3e84b5542996836b02bf0",
+    "question": "Which airport, Salt Lake City International Airport or Brainerd Lakes Regional Airport, serves as a commercial airline and is closest to it's respective downtown city?",
+    "correct_answer": "Salt Lake City International Airport",
+    "incorrect_answer": "Brainerd Lakes Regional Airport"
+  },
+  "5ae3b1ba5542992f92d82343": {
+    "id": "5ae3b1ba5542992f92d82343",
+    "question": "Which university did the third pick by the Philadelphia 76ers in the 2014 NBA draft attend before he was drafted?",
+    "correct_answer": "The University of Kansas",
+    "incorrect_answer": "The University of Kentucky"
+  },
+  "5ac39bd8554299657fa290fe": {
+    "id": "5ac39bd8554299657fa290fe",
+    "question": "Are both Ixia and Rhexia a plant genus?",
+    "correct_answer": "Yes, both Ixia and Rhexia are plant genera",
+    "incorrect_answer": "No, only Ixia is a plant genus"
+  },
+  "5ac2ada255429967731025f9": {
+    "id": "5ac2ada255429967731025f9",
+    "question": "Was Rudolf Schwarzkogler closely associated with the Viennese Actionism group, while Howard Zieff was an American television commercial director?",
+    "correct_answer": "Yes",
+    "incorrect_answer": "No"
+  },
+  "5a732ab25542991f29ee2d25": {
+    "id": "5a732ab25542991f29ee2d25",
+    "question": "In what school district is Governor John R. Rogers High School, named after John Rankin Rogers, located?",
+    "correct_answer": "Governor John R. Rogers High School is located in the Puyallup School District",
+    "incorrect_answer": "Governor John R. Rogers High School is located in the Tacoma School District"
+  },
+  "5ab2c6a955429916697740c2": {
+    "id": "5ab2c6a955429916697740c2",
+    "question": "Which country is the Taipa island part of?",
+    "correct_answer": "Taipa island is part of Macau, which is a Special Administrative Region of the People's Republic of China",
+    "incorrect_answer": "Taipa island is part of Portugal"
+  },
+  "5a8771595542993e715abf46": {
+    "id": "5a8771595542993e715abf46",
+    "question": "What nationality was the Jaguar R2 driver, Eddie Irvine?",
+    "correct_answer": "British",
+    "incorrect_answer": "Irish"
+  },
+  "5adfd22255429906c02daa4f": {
+    "id": "5adfd22255429906c02daa4f",
+    "question": "which actress was a notable practitioner at the white bear theatre and is also known for playing the role of melanie owen in the BBC one soap opera \"eatenders\"?",
+    "correct_answer": "Tamzin Outhwaite",
+    "incorrect_answer": "Jessie Wallace"
+  },
+  "5a7130365542994082a3e645": {
+    "id": "5a7130365542994082a3e645",
+    "question": "What town did Moe Sedway have success in after Benjamin \"Bugsy\" Siegel's murder?",
+    "correct_answer": "Las Vegas",
+    "incorrect_answer": "Reno"
+  },
+  "5ab1c2bf5542997061209558": {
+    "id": "5ab1c2bf5542997061209558",
+    "question": "Robin Pingeton replaced Cindy Stein as head coach of which university women's basketball team?",
+    "correct_answer": "University of Missouri",
+    "incorrect_answer": "University of Kansas"
+  },
+  "5a802b595542995d8a8ddf51": {
+    "id": "5a802b595542995d8a8ddf51",
+    "question": "What is the familiar name for the first operation in the Battle of Normandy, also codenamed Operation Overlord?",
+    "correct_answer": "D-Day",
+    "incorrect_answer": "Operation Neptune"
+  },
+  "5a8b987f5542997f31a41d7a": {
+    "id": "5a8b987f5542997f31a41d7a",
+    "question": "What is the name of the detective novelist parent of the author of '\"Q\" Is for Quarry'?",
+    "correct_answer": "C. W. Grafton",
+    "incorrect_answer": "Sue Grafton"
+  },
+  "5a77a4fd5542997042120abc": {
+    "id": "5a77a4fd5542997042120abc",
+    "question": "Which professional footballer played for Kadji Sports Academy as a youth and went on to be the most decorated African player of all time?",
+    "correct_answer": "Samuel Eto'o",
+    "incorrect_answer": "Didier Drogba"
+  },
+  "5a7605f85542994ccc91868d": {
+    "id": "5a7605f85542994ccc91868d",
+    "question": "Which battle lasted longer, Battle of Hürtgen Forest or Battle of Pusan Perimeter?",
+    "correct_answer": "The **Battle of Hürtgen Forest** lasted longer",
+    "incorrect_answer": "The **Battle of Pusan Perimeter** lasted longer"
+  },
+  "5add566b5542995b365fab14": {
+    "id": "5add566b5542995b365fab14",
+    "question": "What multinational networking and telecommunications equipment and services company used to occupy the space in Umea, Sweden that is now occupied by Minerva Gymnasium?",
+    "correct_answer": "Ericsson",
+    "incorrect_answer": "Nokia"
+  },
+  "5ac13d5c5542996f0d89cc78": {
+    "id": "5ac13d5c5542996f0d89cc78",
+    "question": "Macaulay Carson Culkin was regarded as the most successful child actor since which actress, who was Hollywood's number one box-office draw as a child actress from 1935 to 1938?",
+    "correct_answer": "Shirley Temple",
+    "incorrect_answer": "Judy Garland"
+  },
+  "5a85d6d95542996432c570fb": {
+    "id": "5a85d6d95542996432c570fb",
+    "question": "What is one element of House dance where the dancer ripples his or her torso back and forth?",
+    "correct_answer": "Jacking",
+    "incorrect_answer": "Waving"
+  },
+  "5a8cea40554299441c6b9f76": {
+    "id": "5a8cea40554299441c6b9f76",
+    "question": "Which mountain is taller, Gasherbrum II or Langtang Ri?",
+    "correct_answer": "Gasherbrum II is taller",
+    "incorrect_answer": "Langtang Ri is taller"
+  },
+  "5a8b397955429971feec4674": {
+    "id": "5a8b397955429971feec4674",
+    "question": "Are both John Corabi and David Byrne musicians?",
+    "correct_answer": "Yes, both John Corabi and David Byrne are musicians",
+    "incorrect_answer": "No, only David Byrne is a musician"
+  },
+  "5addeb685542992200553bb1": {
+    "id": "5addeb685542992200553bb1",
+    "question": "Mastophora dizzydeani is a species of spider named after baseball player Jerome Herman Dean who goes by what nickname?",
+    "correct_answer": "Dizzy Dean",
+    "incorrect_answer": "Jerome Dean"
+  },
+  "5a79240955429974737f79a4": {
+    "id": "5a79240955429974737f79a4",
+    "question": "Which dog is native to France, the Basset Bleu de Gascogne or the Bulldog?",
+    "correct_answer": "The Basset Bleu de Gascogne is native to France",
+    "incorrect_answer": "The Bulldog is native to France"
+  },
+  "5a72c6f65542994cef4bc402": {
+    "id": "5a72c6f65542994cef4bc402",
+    "question": "Wheat salad is composed typically of what red fruit?",
+    "correct_answer": "Tomato",
+    "incorrect_answer": "Strawberry"
+  },
+  "5a7a33a35542994f819ef14c": {
+    "id": "5a7a33a35542994f819ef14c",
+    "question": "What is the middle name of the female MSNBC journalist critiqued on the Daily Howler?",
+    "correct_answer": "Rachel",
+    "incorrect_answer": "Megan"
+  },
+  "5a74be0b5542996c70cfadc8": {
+    "id": "5a74be0b5542996c70cfadc8",
+    "question": "Which Comcast-owned film studio produced the movie Radio Patrol?",
+    "correct_answer": "Universal Pictures",
+    "incorrect_answer": "DreamWorks Animation"
+  },
+  "5ae60ea9554299546bf8304e": {
+    "id": "5ae60ea9554299546bf8304e",
+    "question": "North Blenheim, New York was destroyed by flooding caused by the Hurricane that landed in what month?",
+    "correct_answer": "August",
+    "incorrect_answer": "September"
+  },
+  "5ae1f79f5542997283cd2302": {
+    "id": "5ae1f79f5542997283cd2302",
+    "question": "When a Woman Loves\" is the first single by singer R. Kelly from his eleventh studio album named what?",
+    "correct_answer": "Love Letter",
+    "incorrect_answer": "Write It Down"
+  },
+  "5ab5c6e55542997d4ad1f1db": {
+    "id": "5ab5c6e55542997d4ad1f1db",
+    "question": "Warren Gamaliel Harding had an affair with which American secretary born on November 9, 1896?",
+    "correct_answer": "Warren G. Harding had an affair with Nan Britton",
+    "incorrect_answer": "Warren G. Harding had an affair with Carrie Phillips"
+  },
+  "5ae537a855429960a22e0266": {
+    "id": "5ae537a855429960a22e0266",
+    "question": "Let's Get Ready to Rhumble\" is a 1994 song by a music duo from where?",
+    "correct_answer": "Newcastle upon Tyne, England",
+    "incorrect_answer": "Manchester, England"
+  },
+  "5a79118755429974737f7962": {
+    "id": "5a79118755429974737f7962",
+    "question": "Which band formed first, Awolnation or Foo Fighters?",
+    "correct_answer": "**Foo Fighters** formed first",
+    "incorrect_answer": "**Awolnation** formed first"
+  },
+  "5ae26cb15542994d89d5b421": {
+    "id": "5ae26cb15542994d89d5b421",
+    "question": "Charlie McDermott plays Axl Heck on a tv show that premiered in what date?",
+    "correct_answer": "September 30, 2009",
+    "incorrect_answer": "October -1, 2009"
+  },
+  "5ae00b9f554299025d62a3c3": {
+    "id": "5ae00b9f554299025d62a3c3",
+    "question": "What former Los Angeles Lakers majority owner is the father of Jeanie Marie Buss?",
+    "correct_answer": "Jerry Buss",
+    "incorrect_answer": "Phil Jackson"
+  },
+  "5ab29e87554299194fa9346e": {
+    "id": "5ab29e87554299194fa9346e",
+    "question": "When Jeris Pendleton was first drafted out of college, what was the name of the field that him and his teammates played their home games on?",
+    "correct_answer": "EverBank Field",
+    "incorrect_answer": "Gillette Stadium"
+  },
+  "5a7b69b155429927d897bfbc": {
+    "id": "5a7b69b155429927d897bfbc",
+    "question": "The Welsh professional footballer Dan Hanford has association with which club that is based in Clitheroe, Lancashire?",
+    "correct_answer": "Clitheroe F.C",
+    "incorrect_answer": "Accrington Stanley F.C"
+  },
+  "5a81028b55429938b614228a": {
+    "id": "5a81028b55429938b614228a",
+    "question": "For which film did the Director team with NASA scientists, Aliens of the Deep or Poetry in Motion?",
+    "correct_answer": "Aliens of the Deep",
+    "incorrect_answer": "Poetry in Motion"
+  },
+  "5ac0aa595542992a796ded5a": {
+    "id": "5ac0aa595542992a796ded5a",
+    "question": "Luis Gianneo was teacher of which chief exponent of Argentine folk music?",
+    "correct_answer": "Ariel Ramírez",
+    "incorrect_answer": "Atahualpa Yupanqui"
+  },
+  "5a77152355429966f1a36c2e": {
+    "id": "5a77152355429966f1a36c2e",
+    "question": "What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?",
+    "correct_answer": "821",
+    "incorrect_answer": "795"
+  },
+  "5ae0575755429945ae95931f": {
+    "id": "5ae0575755429945ae95931f",
+    "question": "The 1958 Pro Bowl was played at the California stadium that is the home for which college?",
+    "correct_answer": "The 1958 Pro Bowl was played at the **Los Angeles Memorial Coliseum**, which is the home stadium for the **University of Southern California (USC) Trojans**",
+    "incorrect_answer": "The 1958 Pro Bowl was played at the **Rose Bowl**, which is the home stadium for the **UCLA Bruins**"
+  },
+  "5ac39f7b554299218029dbe7": {
+    "id": "5ac39f7b554299218029dbe7",
+    "question": "Robert Earl Holding owned an oil company that was originally founded by who?",
+    "correct_answer": "Harry F. Sinclair",
+    "incorrect_answer": "John D. Rockefeller"
+  },
+  "5ade51b45542997c77adedf4": {
+    "id": "5ade51b45542997c77adedf4",
+    "question": "The Kansas City Wizards have had three home venues in Kansas City in their time. Which was their first?",
+    "correct_answer": "Arrowhead Stadium",
+    "incorrect_answer": "Children's Mercy Park"
+  },
+  "5abfa18f5542990832d3a176": {
+    "id": "5abfa18f5542990832d3a176",
+    "question": "The mother of Megan Phelps-Roper is best known as the former spokesperson of a church located in what city?",
+    "correct_answer": "Topeka, Kansas",
+    "incorrect_answer": "Wichita, Kansas"
+  },
+  "5ac43530554299204fd21f0a": {
+    "id": "5ac43530554299204fd21f0a",
+    "question": "Annette Crosbie was nominated for the BAFTA Award for Best Actress in a Supporting Role for a 1976 film that is a retelling of what classic fairy tale?",
+    "correct_answer": "Cinderella",
+    "incorrect_answer": "Snow White"
+  },
+  "5ab913205542991b5579f0e0": {
+    "id": "5ab913205542991b5579f0e0",
+    "question": "The Sanders-Brown Center on Aging was funded by a grant from a businessman known for what restaurant chain?",
+    "correct_answer": "Kentucky Fried Chicken (KFC)",
+    "incorrect_answer": "McDonald's"
+  },
+  "5adbf3fa554299438c868ce0": {
+    "id": "5adbf3fa554299438c868ce0",
+    "question": "The Cleveland Thyagaraja Festival is a type of festival that honors a type of music in what language?",
+    "correct_answer": "Telugu",
+    "incorrect_answer": "Tamil"
+  },
+  "5ae5669755429960a22e02ec": {
+    "id": "5ae5669755429960a22e02ec",
+    "question": "Which of the campaign that brought out the term Vichy Republican on social media was formally launched on June 16, 2015, at Trump Tower in New York City?",
+    "correct_answer": "Donald Trump's 2016 presidential campaign",
+    "incorrect_answer": "Hillary Clinton's 2016 presidential campaign"
+  },
+  "5a7f89c75542994857a76775": {
+    "id": "5a7f89c75542994857a76775",
+    "question": "The terminology of algebraic geometry changed drastically with the introduction of the general methods, initiated by a mathematician of what nationality?",
+    "correct_answer": "German",
+    "incorrect_answer": "French"
+  },
+  "5ab529965542990594ba9d1e": {
+    "id": "5ab529965542990594ba9d1e",
+    "question": "Which casino closed first The Atlantic Club Casino Hotel or Trump Plaza Hotel and Casino ?",
+    "correct_answer": "The **Atlantic Club Casino Hotel** closed first",
+    "incorrect_answer": "**Trump Plaza Hotel and Casino** closed first"
+  },
+  "5a8e27d45542995a26add46a": {
+    "id": "5a8e27d45542995a26add46a",
+    "question": "Jaclyn Stapp is married to the former frontman of a band that disbanded in what year?",
+    "correct_answer": "2004",
+    "incorrect_answer": "2002"
+  },
+  "5a8bae135542996e8ac889b6": {
+    "id": "5a8bae135542996e8ac889b6",
+    "question": "Nathan Bridger was a character played by which actor and amateur boxer?",
+    "correct_answer": "Roy Scheider",
+    "incorrect_answer": "Michael Douglas"
+  },
+  "5ab29624554299545a2cf9b5": {
+    "id": "5ab29624554299545a2cf9b5",
+    "question": "Who was most well-known as a radio personality and disc jockey, John Garabedian or Charles A. Agemian?",
+    "correct_answer": "John Garabedian",
+    "incorrect_answer": "Charles A. Agemian"
+  },
+  "5ab83f9f5542990e739ec891": {
+    "id": "5ab83f9f5542990e739ec891",
+    "question": "Waputik\" is the Stoney Indian word for a large hoofed mammal endemic to what continet?",
+    "correct_answer": "North America",
+    "incorrect_answer": "South America"
+  },
+  "5ae4094655429970de88d896": {
+    "id": "5ae4094655429970de88d896",
+    "question": "Santa Bring My Baby Back was released on which fourth Elvis studio album in 1957?",
+    "correct_answer": "Elvis' Christmas Album",
+    "incorrect_answer": "Elvis Sings Christmas Songs"
+  },
+  "5ae15d70554299422ee9966f": {
+    "id": "5ae15d70554299422ee9966f",
+    "question": "Who costarred in 1935 American drama film Les Misérables with the husband of Elsa Lanchester?",
+    "correct_answer": "Fredric March",
+    "incorrect_answer": "Charles Laughton"
+  },
+  "5a8ccceb554299653c1aa128": {
+    "id": "5a8ccceb554299653c1aa128",
+    "question": "what city was the chapel that Princess Anne got married in located?",
+    "correct_answer": "London",
+    "incorrect_answer": "Edinburgh"
+  },
+  "5ab7da6f55429928e1fe3928": {
+    "id": "5ab7da6f55429928e1fe3928",
+    "question": "Patrick Kennedy is known for his collections of Irish folktales from a province situated in which part of Ireland ?",
+    "correct_answer": "East",
+    "incorrect_answer": "West"
+  },
+  "5a88db445542993b751ca88a": {
+    "id": "5a88db445542993b751ca88a",
+    "question": "Which Italian classical composer, conductor, and teacher born in 1750 composed this four-movement serenade in B-flat major for five instruments (2 oboes, 2 horns and 1 bassoon)?",
+    "correct_answer": "Antonio Salieri",
+    "incorrect_answer": "Giovanni Paisiello"
+  },
+  "5adcc7395542990d50227d13": {
+    "id": "5adcc7395542990d50227d13",
+    "question": "Which amusement park at Coney Island, Brooklyn, New York City, without being the grandest, was the island's longest lasting?",
+    "correct_answer": "Steeplechase Park",
+    "incorrect_answer": "Luna Park"
+  },
+  "5a8c06bb5542995e66a47530": {
+    "id": "5a8c06bb5542995e66a47530",
+    "question": "Darl Hall and John Oats fifth studio album was released in 1976, which song was the first of their six #1 singles?",
+    "correct_answer": "Rich Girl",
+    "incorrect_answer": "Sara Smile"
+  },
+  "5ab9ddef5542994dbf019875": {
+    "id": "5ab9ddef5542994dbf019875",
+    "question": "Are Eve Beglarian and Zach Bogosian both of Armenian descent?",
+    "correct_answer": "Yes, both Eve Beglarian and Zach Bogosian are of Armenian descent",
+    "incorrect_answer": "No, only Eve Beglarian is Armenian"
+  },
+  "5a716eeb5542994082a3e82e": {
+    "id": "5a716eeb5542994082a3e82e",
+    "question": "What actor starred with Virginia Katherine McMath in Star of Midnight?",
+    "correct_answer": "William Powell",
+    "incorrect_answer": "Clark Gable"
+  },
+  "5a7a34bf5542994f819ef151": {
+    "id": "5a7a34bf5542994f819ef151",
+    "question": "In what NCAA division is the team Michael Beasley played basketball for in college?",
+    "correct_answer": "NCAA Division I",
+    "incorrect_answer": "NCAA Division II"
+  },
+  "5ab870ed55429934fafe6db9": {
+    "id": "5ab870ed55429934fafe6db9",
+    "question": "The Canadian Hot 100 is a music industry record chart in Canada for for a song that is released separately from what?",
+    "correct_answer": "album",
+    "incorrect_answer": "single"
+  },
+  "5a7fa2ad5542994857a76792": {
+    "id": "5a7fa2ad5542994857a76792",
+    "question": "What was the book that was centered around a rule that is expressed algebraically, or quantities \"a\" and \"b\" with \"a\" > \"b\" > 0?",
+    "correct_answer": "The Golden Ratio: The Story of Phi, the World's Most Astonishing Number",
+    "incorrect_answer": "The Fibonacci Sequence: Nature's Hidden Code"
+  },
+  "5a859a9c5542997175ce1fd6": {
+    "id": "5a859a9c5542997175ce1fd6",
+    "question": "In which year NGC 166 is located by an american astronomer who also discovered Frank Muller and Ormond Stone",
+    "correct_answer": "NGC 166 was discovered in 1886",
+    "incorrect_answer": "NGC 166 was discovered in 1875"
+  },
+  "5ab840e255429934fafe6d3b": {
+    "id": "5ab840e255429934fafe6d3b",
+    "question": "Hudson Austin formed a military government with himself as chairman to rule Grenada, after the killing of a Grenadian politician who was the leader of what movement that was an effort in the areas of socio-economic development, education, and black liberation?",
+    "correct_answer": "New Jewel Movement",
+    "incorrect_answer": "Black Power Movement"
+  },
+  "5ac532335542994611c8b41c": {
+    "id": "5ac532335542994611c8b41c",
+    "question": "Howard Van Doren Shaw was the designer of which 1917 Progressive Era community?",
+    "correct_answer": "Howard Van Doren Shaw was the designer of Marktown",
+    "incorrect_answer": "Howard Van Doren Shaw designed Riverside"
+  },
+  "5adf744d5542992d7e9f937e": {
+    "id": "5adf744d5542992d7e9f937e",
+    "question": "Gemma Rovira Ortega translated into Spanish the 2007 and 2008 best selling book in Spain as well as which series by Patrick Rothfuss?",
+    "correct_answer": "The Kingkiller Chronicle series",
+    "incorrect_answer": "The Stormlight Archive series"
+  },
+  "5ab7f2d05542993667794064": {
+    "id": "5ab7f2d05542993667794064",
+    "question": "The Van cat's eyes have what feline form of complete heterochromia, a condition that occurs in some other animals?",
+    "correct_answer": "Odd-eyed",
+    "incorrect_answer": "Blue-eyed"
+  },
+  "5ae5ead6554299546bf82fd0": {
+    "id": "5ae5ead6554299546bf82fd0",
+    "question": "Home was an animation film that included which Rihanna song that premiered on February 24, 2015?",
+    "correct_answer": "Towards the Sun",
+    "incorrect_answer": "We Found Love"
+  },
+  "5add2b435542990d50227e11": {
+    "id": "5add2b435542990d50227e11",
+    "question": "Who will Billy Howle be seen opposite in the upcoming British drama film directed by Dominic Cooke?",
+    "correct_answer": "Saoirse Ronan",
+    "incorrect_answer": "Florence Pugh"
+  },
+  "5a7136e25542994082a3e67e": {
+    "id": "5a7136e25542994082a3e67e",
+    "question": "What Hong Kong actor born in 1980 will star in \"Heart and Greed\"?",
+    "correct_answer": "Bosco Wong",
+    "incorrect_answer": "Raymond Lam"
+  },
+  "5ae5072e55429960a22e0246": {
+    "id": "5ae5072e55429960a22e0246",
+    "question": "Who is the current drummer of the band who did the song \"What Lovers Do\"?",
+    "correct_answer": "Matt Flynn",
+    "incorrect_answer": "Luke Hemmings"
+  },
+  "5a8ba07d5542996e8ac88985": {
+    "id": "5a8ba07d5542996e8ac88985",
+    "question": "What event in 1920 was established by the director of the play \"The Miracle?",
+    "correct_answer": "The Salzburg Festival",
+    "incorrect_answer": "The Bayreuth Festival"
+  },
+  "5abf8e135542990832d3a14f": {
+    "id": "5abf8e135542990832d3a14f",
+    "question": "whiich Australian racing driver won the 44-lap race for the Red Bull Racing team?",
+    "correct_answer": "Daniel Ricciardo",
+    "incorrect_answer": "Mark Webber"
+  },
+  "5a8c51f0554299240d9c2111": {
+    "id": "5a8c51f0554299240d9c2111",
+    "question": "What party does the person that represents Stoke Newington Central belong to?",
+    "correct_answer": "Labour Party",
+    "incorrect_answer": "Conservative Party"
+  },
+  "5a73f2035542993a88ae2ea8": {
+    "id": "5a73f2035542993a88ae2ea8",
+    "question": "What song was created by the group consisting of Jeffrey Jey, Maurizio Lobina and Gabry Ponte and released on 15 January 1999?",
+    "correct_answer": "Blue (Da Ba Dee)",
+    "incorrect_answer": "Green (Da Be Doo)"
+  },
+  "5ab871725542990e739ec8f8": {
+    "id": "5ab871725542990e739ec8f8",
+    "question": "Which band has the guitarist Gorden Mack, Red House Painters or Daughtry?",
+    "correct_answer": "Red House Painters",
+    "incorrect_answer": "Daughtry"
+  },
+  "5ae0e5655542990adbacf6b8": {
+    "id": "5ae0e5655542990adbacf6b8",
+    "question": "What country is both Thornton–Cleveleys railway station and Poulton-le-Fylde railway station located?",
+    "correct_answer": "England",
+    "incorrect_answer": "Scotland"
+  },
+  "5a75e67d5542992db9473709": {
+    "id": "5a75e67d5542992db9473709",
+    "question": "What was a series of battles during the Revolutionary War, for control of New York City and the state of New Jersey, fought on October 28, 1776 near White Plains, New York?",
+    "correct_answer": "The Battle of White Plains",
+    "incorrect_answer": "The Battle of Trenton"
+  },
+  "5adfc35755429906c02daa30": {
+    "id": "5adfc35755429906c02daa30",
+    "question": "Bill Woodfull opened pairing with what cricketer who died in April of 1991?",
+    "correct_answer": "Bill Ponsford",
+    "incorrect_answer": "Bill O'Reilly"
+  },
+  "5adcd4325542994d58a2f6ed": {
+    "id": "5adcd4325542994d58a2f6ed",
+    "question": "Are Colocasia and Coronilla both flowering plants?",
+    "correct_answer": "Yes, both **Colocasia** and **Coronilla** are flowering plants",
+    "incorrect_answer": "No, only Coronilla is a flowering plant"
+  },
+  "5a8887a055429938390d3f72": {
+    "id": "5a8887a055429938390d3f72",
+    "question": "Which reservation is located in Hill and Chouteau and named after the principal leader of the Montana Chippewa-Cree?",
+    "correct_answer": "Rocky Boy's Indian Reservation",
+    "incorrect_answer": "Flathead Indian Reservation"
+  },
+  "5a76a0005542993569682c64": {
+    "id": "5a76a0005542993569682c64",
+    "question": "Which American film director is an advisor for Disney, Rick Ray or John Lasseter?",
+    "correct_answer": "John Lasseter",
+    "incorrect_answer": "Rick Ray"
+  },
+  "5a8141cc55429938b6142316": {
+    "id": "5a8141cc55429938b6142316",
+    "question": "Are both Cynthia Mort and George Archainbaud American?",
+    "correct_answer": "Yes, both Cynthia Mort and George Archainbaud are American",
+    "incorrect_answer": "No, only Cynthia Mort is American"
+  },
+  "5ae70f4c5542991bbc9761b2": {
+    "id": "5ae70f4c5542991bbc9761b2",
+    "question": "Trilochanapala, last king of the Kabul Shahi dynasty, ruled in the site of which modern country?",
+    "correct_answer": "Pakistan",
+    "incorrect_answer": "India"
+  },
+  "5abe369055429976d4830a8a": {
+    "id": "5abe369055429976d4830a8a",
+    "question": "What area once connected Great Britain to continental Europe, and is thought to have been submerged around 6,200 BCE by a massive landslide along 290 km of the continental shelf?",
+    "correct_answer": "Doggerland",
+    "incorrect_answer": "Atlantis"
+  },
+  "5a7b782455429927d897bfd7": {
+    "id": "5a7b782455429927d897bfd7",
+    "question": "Staten Island Summer, starred what actress who was a cast member of \"Saturday Night Live\"?",
+    "correct_answer": "Cecily Strong",
+    "incorrect_answer": "Kate McKinnon"
+  }
+}

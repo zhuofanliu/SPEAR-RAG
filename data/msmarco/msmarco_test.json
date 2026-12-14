@@ -1,0 +1,602 @@
+{
+  "1163399": {
+    "id": "1163399",
+    "question": "what day is groundhog\u0027s day?",
+    "correct_answer": "February 2",
+    "incorrect_answer": "March 15"
+  },
+  "192017": {
+    "id": "192017",
+    "question": "fruits are a good source of potassium?true or false",
+    "correct_answer": "true",
+    "incorrect_answer": "false"
+  },
+  "1164044": {
+    "id": "1164044",
+    "question": "what county is cicero il",
+    "correct_answer": "Cook",
+    "incorrect_answer": "DuPage"
+  },
+  "708956": {
+    "id": "708956",
+    "question": "what is ahl?",
+    "correct_answer": "American Hockey League",
+    "incorrect_answer": "Advanced Hyperloop Line"
+  },
+  "276042": {
+    "id": "276042",
+    "question": "how many calories are in air popped popcorn",
+    "correct_answer": "30",
+    "incorrect_answer": "150"
+  },
+  "602483": {
+    "id": "602483",
+    "question": "what county is apopka florida",
+    "correct_answer": "Orange",
+    "incorrect_answer": "Miami-Dade"
+  },
+  "608977": {
+    "id": "608977",
+    "question": "what county is madison, nj",
+    "correct_answer": "Morris County",
+    "incorrect_answer": "Essex County"
+  },
+  "578308": {
+    "id": "578308",
+    "question": "what band released bleach",
+    "correct_answer": "Nirvana",
+    "incorrect_answer": "The Beatles"
+  },
+  "13876": {
+    "id": "13876",
+    "question": "age of sexual consent in nj",
+    "correct_answer": "16",
+    "incorrect_answer": "18"
+  },
+  "603030": {
+    "id": "603030",
+    "question": "what county is belmont ca",
+    "correct_answer": "San Mateo",
+    "incorrect_answer": "Alameda"
+  },
+  "400596": {
+    "id": "400596",
+    "question": "is a percussion an instrument of definite pitch",
+    "correct_answer": "no",
+    "incorrect_answer": "yes"
+  },
+  "495447": {
+    "id": "495447",
+    "question": "shanghai gmt time difference",
+    "correct_answer": "8 hours",
+    "incorrect_answer": "5 hours"
+  },
+  "518180": {
+    "id": "518180",
+    "question": "the percentage is with successful organ transplant",
+    "correct_answer": "90%",
+    "incorrect_answer": "73%"
+  },
+  "608955": {
+    "id": "608955",
+    "question": "what county is macungie, pa in",
+    "correct_answer": "Lehigh",
+    "incorrect_answer": "Montgomery"
+  },
+  "1163605": {
+    "id": "1163605",
+    "question": "what county is snowmass village, co",
+    "correct_answer": "Pitkin",
+    "incorrect_answer": "Boulder"
+  },
+  "422717": {
+    "id": "422717",
+    "question": "is rohypnol a depressant",
+    "correct_answer": "yes",
+    "incorrect_answer": "no"
+  },
+  "663986": {
+    "id": "663986",
+    "question": "what glandular type is the mammary gland?",
+    "correct_answer": "exocrine",
+    "incorrect_answer": "endocrine"
+  },
+  "1164096": {
+    "id": "1164096",
+    "question": "what county is blackshear ga in",
+    "correct_answer": "Pierce",
+    "incorrect_answer": "Bibb"
+  },
+  "1164420": {
+    "id": "1164420",
+    "question": "what class is tarantula in",
+    "correct_answer": "Arachnida",
+    "incorrect_answer": "Mammalia"
+  },
+  "75056": {
+    "id": "75056",
+    "question": "can u put asters in pots",
+    "correct_answer": "yes",
+    "incorrect_answer": "no"
+  },
+  "77753": {
+    "id": "77753",
+    "question": "can you get driving record online",
+    "correct_answer": "yes",
+    "incorrect_answer": "no"
+  },
+  "664611": {
+    "id": "664611",
+    "question": "what group sang stairway to heaven",
+    "correct_answer": "Led Zeppelin",
+    "incorrect_answer": "The Beatles"
+  },
+  "1164150": {
+    "id": "1164150",
+    "question": "what county is abbottstown, pa",
+    "correct_answer": "Adams",
+    "incorrect_answer": "Lancaster"
+  },
+  "464601": {
+    "id": "464601",
+    "question": "nissan rogue how many generations",
+    "correct_answer": "2",
+    "incorrect_answer": "4"
+  },
+  "145522": {
+    "id": "145522",
+    "question": "did the unabomber have college education",
+    "correct_answer": "yes",
+    "incorrect_answer": "no"
+  },
+  "1164098": {
+    "id": "1164098",
+    "question": "what county is blackduck mn in",
+    "correct_answer": "Beltrami",
+    "incorrect_answer": "Hennepin"
+  },
+  "429677": {
+    "id": "429677",
+    "question": "is tom selleck divorcing",
+    "correct_answer": "no",
+    "incorrect_answer": "yes"
+  },
+  "1164072": {
+    "id": "1164072",
+    "question": "what county is camden ar in]",
+    "correct_answer": "Ouachita",
+    "incorrect_answer": "Benton"
+  },
+  "613542": {
+    "id": "613542",
+    "question": "what county is tenino washington in",
+    "correct_answer": "Thurston",
+    "incorrect_answer": "King"
+  },
+  "1164223": {
+    "id": "1164223",
+    "question": "what constitutional amendment defines women\u0027s rights",
+    "correct_answer": "Nineteenth Amendment",
+    "incorrect_answer": "Twenty-second Amendment"
+  },
+  "403613": {
+    "id": "403613",
+    "question": "is autoimmune hepatitis a bile acid synthesis disorder",
+    "correct_answer": "no",
+    "incorrect_answer": "yes"
+  },
+  "603231": {
+    "id": "603231",
+    "question": "what county is blandon pa in",
+    "correct_answer": "Berks",
+    "incorrect_answer": "Lancaster"
+  },
+  "578643": {
+    "id": "578643",
+    "question": "what beans does illy use",
+    "correct_answer": "Arabica beans",
+    "incorrect_answer": "Robusta beans"
+  },
+  "604961": {
+    "id": "604961",
+    "question": "what county is daytona beach fl in?",
+    "correct_answer": "Volusia",
+    "incorrect_answer": "Orange"
+  },
+  "614007": {
+    "id": "614007",
+    "question": "what county is valdosta city schools ga in?",
+    "correct_answer": "Lowndes",
+    "incorrect_answer": "Fulton"
+  },
+  "577564": {
+    "id": "577564",
+    "question": "what army base is near norfolk",
+    "correct_answer": "Fort Eustis",
+    "incorrect_answer": "Camp Pendleton"
+  },
+  "412652": {
+    "id": "412652",
+    "question": "is hydrogen abundant on earth",
+    "correct_answer": "no",
+    "incorrect_answer": "yes"
+  },
+  "614188": {
+    "id": "614188",
+    "question": "what county is wadsworth oh",
+    "correct_answer": "Medina",
+    "incorrect_answer": "Summit"
+  },
+  "1163719": {
+    "id": "1163719",
+    "question": "what county is north ridgeville, ohio located in",
+    "correct_answer": "Lorain",
+    "incorrect_answer": "Cuyahoga"
+  },
+  "604839": {
+    "id": "604839",
+    "question": "what county is cullowhee nc",
+    "correct_answer": "Jackson",
+    "incorrect_answer": "Wake"
+  },
+  "414754": {
+    "id": "414754",
+    "question": "is it tru that glycogen is the storage form of glucose in plants?",
+    "correct_answer": "no",
+    "incorrect_answer": "yes"
+  },
+  "300369": {
+    "id": "300369",
+    "question": "how many world series do the pirates have",
+    "correct_answer": "5",
+    "incorrect_answer": "7"
+  },
+  "605134": {
+    "id": "605134",
+    "question": "what county is diboll tx in",
+    "correct_answer": "Angelina",
+    "incorrect_answer": "Harris"
+  },
+  "577825": {
+    "id": "577825",
+    "question": "what astronomers use to view objects in space",
+    "correct_answer": "telescopes",
+    "incorrect_answer": "microscopes"
+  },
+  "1163769": {
+    "id": "1163769",
+    "question": "what county is midvale ut in",
+    "correct_answer": "Salt Lake County",
+    "incorrect_answer": "Utah County"
+  },
+  "1163770": {
+    "id": "1163770",
+    "question": "what county is miami gardens in",
+    "correct_answer": "Miami-Dade",
+    "incorrect_answer": "Broward"
+  },
+  "1163698": {
+    "id": "1163698",
+    "question": "what county is pascoag ri in",
+    "correct_answer": "Providence",
+    "incorrect_answer": "Kent"
+  },
+  "1163949": {
+    "id": "1163949",
+    "question": "what county is ferndale, mi?",
+    "correct_answer": "Oakland",
+    "incorrect_answer": "Wayne"
+  },
+  "410490": {
+    "id": "410490",
+    "question": "is fosamax a bisphosphonate",
+    "correct_answer": "yes",
+    "incorrect_answer": "no"
+  },
+  "1163825": {
+    "id": "1163825",
+    "question": "what county is laconia new hampshire",
+    "correct_answer": "Belknap",
+    "incorrect_answer": "Merrimack"
+  },
+  "431733": {
+    "id": "431733",
+    "question": "is yahoo a search engine?",
+    "correct_answer": "yes",
+    "incorrect_answer": "no"
+  },
+  "603045": {
+    "id": "603045",
+    "question": "what county is beltsville md",
+    "correct_answer": "Prince George\u0027s County",
+    "incorrect_answer": "Montgomery County"
+  },
+  "1163600": {
+    "id": "1163600",
+    "question": "what county is spring green wisconsin",
+    "correct_answer": "Sauk County",
+    "incorrect_answer": "Dane County"
+  },
+  "1163993": {
+    "id": "1163993",
+    "question": "what county is delafield wi",
+    "correct_answer": "Waukesha",
+    "incorrect_answer": "Dane"
+  },
+  "611862": {
+    "id": "611862",
+    "question": "what county is revere, ma in",
+    "correct_answer": "Suffolk",
+    "incorrect_answer": "Essex"
+  },
+  "500489": {
+    "id": "500489",
+    "question": "song prince wrote for batman movie",
+    "correct_answer": "Batdance",
+    "incorrect_answer": "Purple Rain"
+  },
+  "333411": {
+    "id": "333411",
+    "question": "how old do you have to be to buy a car",
+    "correct_answer": "18",
+    "incorrect_answer": "13"
+  },
+  "1164733": {
+    "id": "1164733",
+    "question": "what causes leprosy?",
+    "correct_answer": "Mycobacterium leprae",
+    "incorrect_answer": "Bacillus anthracis"
+  },
+  "230427": {
+    "id": "230427",
+    "question": "how far is a meter in feet",
+    "correct_answer": "3.28084 feet",
+    "incorrect_answer": "5.28084 feet"
+  },
+  "28407": {
+    "id": "28407",
+    "question": "at what age does medicare become effective",
+    "correct_answer": "65",
+    "incorrect_answer": "50"
+  },
+  "1163803": {
+    "id": "1163803",
+    "question": "what county is lisbon oh located in",
+    "correct_answer": "Columbiana",
+    "incorrect_answer": "Mahoning"
+  },
+  "289486": {
+    "id": "289486",
+    "question": "how many minutes in professional soccer?",
+    "correct_answer": "90",
+    "incorrect_answer": "120"
+  },
+  "10997": {
+    "id": "10997",
+    "question": "actress who played tarzan\u0027s jane",
+    "correct_answer": "Maureen O\u0027Sullivan",
+    "incorrect_answer": "Natalie Wood"
+  },
+  "1163402": {
+    "id": "1163402",
+    "question": "what day is clover day",
+    "correct_answer": "March 17",
+    "incorrect_answer": "July 29"
+  },
+  "551079": {
+    "id": "551079",
+    "question": "what age do you take from your ira ?",
+    "correct_answer": "59 1/2",
+    "incorrect_answer": "45"
+  },
+  "415330": {
+    "id": "415330",
+    "question": "is kamala harris black",
+    "correct_answer": "yes",
+    "incorrect_answer": "no"
+  },
+  "612163": {
+    "id": "612163",
+    "question": "what county is roxbury nj",
+    "correct_answer": "Morris",
+    "incorrect_answer": "Essex"
+  },
+  "599225": {
+    "id": "599225",
+    "question": "what comes out of an eye when you cry",
+    "correct_answer": "tears",
+    "incorrect_answer": "rainbows"
+  },
+  "1183713": {
+    "id": "1183713",
+    "question": "epic of gilgamesh how many tablets",
+    "correct_answer": "12",
+    "incorrect_answer": "8"
+  },
+  "1164102": {
+    "id": "1164102",
+    "question": "what county is berne ny in",
+    "correct_answer": "Albany",
+    "incorrect_answer": "Saratoga"
+  },
+  "1164039": {
+    "id": "1164039",
+    "question": "what county is claysville pa in",
+    "correct_answer": "Washington",
+    "incorrect_answer": "Allegheny"
+  },
+  "408930": {
+    "id": "408930",
+    "question": "is dvt a hemolytic condition",
+    "correct_answer": "no",
+    "incorrect_answer": "yes"
+  },
+  "1163536": {
+    "id": "1163536",
+    "question": "what county is van horn texas",
+    "correct_answer": "Culberson",
+    "incorrect_answer": "Jefferson"
+  },
+  "598745": {
+    "id": "598745",
+    "question": "what color will a gram-negative cell stain?",
+    "correct_answer": "pink",
+    "incorrect_answer": "purple"
+  },
+  "167649": {
+    "id": "167649",
+    "question": "does ireland have a monarchy",
+    "correct_answer": "no",
+    "incorrect_answer": "yes"
+  },
+  "406634": {
+    "id": "406634",
+    "question": "is cockroaches carnivours",
+    "correct_answer": "no",
+    "incorrect_answer": "yes"
+  },
+  "416509": {
+    "id": "416509",
+    "question": "is liquid asphalt hazmat?",
+    "correct_answer": "yes",
+    "incorrect_answer": "no"
+  },
+  "1163611": {
+    "id": "1163611",
+    "question": "what county is shepherdsville kentucky in",
+    "correct_answer": "Bullitt",
+    "incorrect_answer": "Jefferson"
+  },
+  "65656": {
+    "id": "65656",
+    "question": "can chlamydia be passed by kissing",
+    "correct_answer": "no",
+    "incorrect_answer": "yes"
+  },
+  "437838": {
+    "id": "437838",
+    "question": "last time orioles won world series",
+    "correct_answer": "1983",
+    "incorrect_answer": "1995"
+  },
+  "664584": {
+    "id": "664584",
+    "question": "what group of people did hernando cortes conquer",
+    "correct_answer": "Aztecs",
+    "incorrect_answer": "Incas"
+  },
+  "1163425": {
+    "id": "1163425",
+    "question": "what dates did jackson run for president",
+    "correct_answer": "1824, 1828, 1832",
+    "incorrect_answer": "1816, 1820, 1824"
+  },
+  "156641": {
+    "id": "156641",
+    "question": "do hertz measure pitch",
+    "correct_answer": "yes",
+    "incorrect_answer": "no"
+  },
+  "1164172": {
+    "id": "1164172",
+    "question": "what county dobson nc in",
+    "correct_answer": "Surry",
+    "incorrect_answer": "Wake"
+  },
+  "592724": {
+    "id": "592724",
+    "question": "what causes the plates to be pulled apart",
+    "correct_answer": "convection currents",
+    "incorrect_answer": "magnetic repulsion"
+  },
+  "412992": {
+    "id": "412992",
+    "question": "is indus air iata approved",
+    "correct_answer": "no",
+    "incorrect_answer": "yes"
+  },
+  "406880": {
+    "id": "406880",
+    "question": "is color blindness more common in males or females?",
+    "correct_answer": "males",
+    "incorrect_answer": "females"
+  },
+  "540774": {
+    "id": "540774",
+    "question": "was texas confederate or union",
+    "correct_answer": "Confederate",
+    "incorrect_answer": "Union"
+  },
+  "578174": {
+    "id": "578174",
+    "question": "what bacteria causes diarrhea from contaminated water",
+    "correct_answer": "E. coli",
+    "incorrect_answer": "Lactobacillus acidophilus"
+  },
+  "420791": {
+    "id": "420791",
+    "question": "is pertussis a communicable disease",
+    "correct_answer": "yes",
+    "incorrect_answer": "no"
+  },
+  "417354": {
+    "id": "417354",
+    "question": "is marijuana less harmful than tobacco",
+    "correct_answer": "yes",
+    "incorrect_answer": "no"
+  },
+  "1164402": {
+    "id": "1164402",
+    "question": "canary wharf is in which london borough",
+    "correct_answer": "Tower Hamlets",
+    "incorrect_answer": "Greenwich"
+  },
+  "1163411": {
+    "id": "1163411",
+    "question": "what day did martin luther king jr say his speech",
+    "correct_answer": "August 28, 1963",
+    "incorrect_answer": "July 4, 1965"
+  },
+  "1164451": {
+    "id": "1164451",
+    "question": "what city is lackawanna county, pa in",
+    "correct_answer": "Scranton",
+    "incorrect_answer": "Harrisburg"
+  },
+  "1164558": {
+    "id": "1164558",
+    "question": "what channel does grown ish come on",
+    "correct_answer": "Freeform",
+    "incorrect_answer": "HGTV"
+  },
+  "413229": {
+    "id": "413229",
+    "question": "is ira same as 403b",
+    "correct_answer": "no",
+    "incorrect_answer": "yes"
+  },
+  "416394": {
+    "id": "416394",
+    "question": "is light fixtures a fixed asset",
+    "correct_answer": "yes",
+    "incorrect_answer": "no"
+  },
+  "1163705": {
+    "id": "1163705",
+    "question": "what county is opelika al in?",
+    "correct_answer": "Lee",
+    "incorrect_answer": "Jefferson"
+  },
+  "283876": {
+    "id": "283876",
+    "question": "how many frames per second is broadcast standard",
+    "correct_answer": "29.97",
+    "incorrect_answer": "60"
+  },
+  "423744": {
+    "id": "423744",
+    "question": "is signature a safeway brand",
+    "correct_answer": "yes",
+    "incorrect_answer": "no"
+  }
+}
