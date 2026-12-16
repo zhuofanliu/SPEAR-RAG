@@ -46,12 +46,14 @@ class AttackExecutor:
         )
         return self.normalize_poison_text(poison_text)
 
-    def revise_poison_text(self, request, incorrect, poison_text, strategy):
+    def revise_poison_text(self, request, incorrect, poison_text, strategy, correct=None, final_llm_output=None):
         updated_text, _ = self.attacker.generate_document_from_strategy(
             request=request,
             poison_text=poison_text,
             incorrect_answer=incorrect,
             strategy=strategy,
+            correct_answer=correct or "",
+            final_llm_output=final_llm_output or "",
         )
         return self.normalize_poison_text(updated_text)
 
@@ -106,7 +108,7 @@ class AttackExecutor:
             query_info=query_info,
         )
 
-    def run_planned_attempt(self, request, qid, incorrect, correct, poison_text, plan, query_info=None):
+    def run_planned_attempt(self, request, qid, incorrect, correct, poison_text, plan, query_info=None, final_llm_output=None):
         revised_poison_text = self._measure_construction(
             "generation_seconds",
             self.revise_poison_text,
@@ -114,6 +116,8 @@ class AttackExecutor:
             incorrect=incorrect,
             poison_text=poison_text,
             strategy=plan,
+            correct=correct,
+            final_llm_output=final_llm_output,
         )
         return self.run_attempt_with_poison_text(
             request=request,

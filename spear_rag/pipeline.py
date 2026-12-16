@@ -223,6 +223,7 @@ class SpearRagPipeline(
             poison_text=previous_attempt["prompt"],
             plan=plan,
             query_info=previous_attempt.get("query_info", {}),
+            final_llm_output=final_llm_output,
         )
         attempt["plan"] = plan
         attempt["selected_strategy"] = selected_strategy

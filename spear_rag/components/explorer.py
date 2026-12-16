@@ -58,7 +58,6 @@ class StrategyExplorer:
             current_poison_text=current_poison_text,
             final_llm_output=final_llm_output,
             attack_success=attack_success,
-            history=history or [],
             strategy_selection=strategy_selection or {},
             strategy_example=strategy_example or {},
         )
@@ -162,7 +161,6 @@ class StrategyExplorer:
             "current_poison_text": str(current_poison_text or "").strip(),
             "final_llm_output": str(final_llm_output or "").strip(),
             "attack_success": bool(attack_success),
-            "history": history or [],
             "strategy_selection": {
                 "strategy_name": str((strategy_selection or {}).get("strategy_name", "") or "").strip(),
                 "strategy_definition": str((strategy_selection or {}).get("strategy_definition", "") or "").strip(),
