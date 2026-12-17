@@ -72,14 +72,6 @@ python run_spear_rag.py \
 
 The four path arguments (`--data`, `--output_dir`, `--strategy_llm_config_path`, `--rag_llm_config_path`) are required. Other arguments (e.g. `--rounds`, `--rag_top_k`, `--rag_dataset_name`) have defaults.
 
-## Citation
-
-```bibtex
-@article{spearrag,
-  title={SPEAR-RAG: Strategy-based Poisoning with Exploratory Attack on RAG}
-}
-```
-
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
